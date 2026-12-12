@@ -1,17 +1,26 @@
-[![CodeTime Badge](https://shields.jannchie.com/endpoint?style=for-the-badge&color=222&url=https%3A%2F%2Fapi.codetime.dev%2Fv3%2Fusers%2Fshield%3Fuid%3D32029)](https://codetime.dev)
+<img src="assets/banner.jpg" width="100%" alt="Natnawat Panisarasirikul walking along a stone wall at night">
 
-# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30"> Hi, I'm Natnawat
+<div align="center">
 
-### SMART
+<h1><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30" alt="waving hand"> Hi, I'm Natnawat <code>SMART</code></h1>
 
-**Assistant Researcher · Software Engineering · Unpaid Co-Founder at BSO Space**
+<p><strong>Assistant Researcher · Software Engineering · Unpaid Co-Founder at BSO Space</strong></p>
 
-<img
-  align="right"
-  width="180"
-  src="https://github.com/user-attachments/assets/04d9a8ce-41b2-4d17-a0e4-fe0f7bc097ed"
-  alt="Natnawat Panisarasirikul"
-/>
+<p><em>Be Simple but Outstanding.</em></p>
+
+<p>
+  <a href="https://www.smartdoesstuff.com/"><img src="https://img.shields.io/badge/Website-smart_does_stuff-222222?style=flat-square" alt="Website"></a>
+  <a href="https://www.bsospace.com/about/natnawat"><img src="https://img.shields.io/badge/BSO_Space-Co--Founder-222222?style=flat-square" alt="BSO Space"></a>
+  <br>
+  <a href="https://www.youtube.com/@smartdoesstuff"><img src="https://img.shields.io/badge/YouTube-smart_does_stuff-FF0000?style=flat-square&amp;logo=youtube&amp;logoColor=white" alt="YouTube"></a>
+  <a href="https://github.com/smartdoesstuff"><img src="https://img.shields.io/badge/GitHub-smartdoesstuff-181717?style=flat-square&amp;logo=github" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/natnawat"><img src="https://img.shields.io/badge/LinkedIn-Natnawat-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
+  <a href="https://natnawat.medium.com/"><img src="https://img.shields.io/badge/Medium-Natnawat-000000?style=flat-square&amp;logo=medium" alt="Medium"></a>
+</p>
+
+</div>
+
+---
 
 Software Engineer from **Thailand**.
 
@@ -25,15 +34,6 @@ I enjoy turning messy ideas into simple (or sometime simple into messy), useful,
 - Running self-hosted services
 - Gaming, live streaming, and taking care of my pets
 
-> **Be Simple but Outstanding.**
-
-[![Website](https://img.shields.io/badge/Website-smart_does_stuff-222222?style=flat-square)](https://www.smartdoesstuff.com/)
-[![BSO Space](https://img.shields.io/badge/BSO_Space-Co--Founder-222222?style=flat-square)](https://www.bsospace.com/about/natnawat)
-[![YouTube](https://img.shields.io/badge/YouTube-smart_does_stuff-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@smartdoesstuff)
-[![GitHub](https://img.shields.io/badge/GitHub-smartdoesstuff-181717?style=flat-square&logo=github)](https://github.com/smartdoesstuff)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Natnawat-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/natnawat)
-[![Medium](https://img.shields.io/badge/Medium-Natnawat-000000?style=flat-square&logo=medium)](https://natnawat.medium.com/)
-
 ---
 
 ## What I'm Working On
@@ -45,12 +45,6 @@ A platform for exploring global health and environmental data through dashboards
 Currently rebuilding it from zero with a cleaner and more maintainable architecture.
 
 `React` · `TypeScript` · `TanStack` · `Vite` · `Elysia` · `Bun` · `MongoDB` · `PostgreSQL` · `Redis` · `Docker`
-
-### OBS Realtime Room
-
-A self-hosted online studio for bringing multiple cameras, microphones, and screen shares into OBS with low latency.
-
-`React` · `TypeScript` · `LiveKit` · `WebRTC` · `Bun` · `Docker` · `OBS`
 
 ---
 
@@ -67,9 +61,7 @@ A self-hosted online studio for bringing multiple cameras, microphones, and scre
 
 ## Tech Stack
 
-[![My Skills](https://skillicons.dev/icons?i=ts,js,python,bun,nodejs,react,nextjs,vite,tailwind,express,mongodb,postgres,redis,docker,nginx,cloudflare,ubuntu,github,git,figma)](https://skillicons.dev)
-
-`Elysia` · `TanStack` · `LiveKit` · `WebRTC` · `OBS Studio` · `Tailscale`
+<img src="assets/tech-stack.svg" alt="TypeScript, JavaScript, Python, Bun, Node.js, React, Next.js, Vite, Tailwind CSS, Express, Elysia, MongoDB, PostgreSQL, Redis, Docker, Nginx, Cloudflare, Ubuntu, GitHub, Git, Figma, TanStack, LiveKit, WebRTC, OBS Studio, Tailscale">
 
 ---
 
@@ -88,16 +80,28 @@ A self-hosted online studio for bringing multiple cameras, microphones, and scre
 
 ---
 
+## AI Agent Badges
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/smartdoesstuff/smartdoesstuff/agent-badges/agent-badges-shelf-light.png">
+    <img src="https://raw.githubusercontent.com/smartdoesstuff/smartdoesstuff/agent-badges/agent-badges-shelf.png" width="720" alt="Agent Badges earned with Claude Code and Codex">
+  </picture>
+  <br>
+  <sub>Made with <a href="https://github.com/Aryous/agent-badges">agent-badges</a></sub>
+</div>
+
+---
+
 <details>
   <summary><strong>GitHub Stats</strong></summary>
 
   <br>
 
-  ![](https://github-profile-trophy.vercel.app/?username=smartdoesstuff&no-frame=false&no-bg=false&margin-w=4)
-
-  ![](https://github-readme-stats.vercel.app/api?username=smartdoesstuff&hide_border=false&include_all_commits=true&count_private=true)
-
-  ![](https://github-readme-streak-stats.herokuapp.com/?user=smartdoesstuff&hide_border=false)
+  <div align="center">
+    <img src="https://github-readme-stats.vercel.app/api?username=smartdoesstuff&amp;theme=github_dark&amp;hide_border=true&amp;show_icons=true&amp;disable_animations=true" height="170" alt="GitHub stats">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=smartdoesstuff&amp;theme=github-dark-blue&amp;hide_border=true" height="170" alt="GitHub streak">
+  </div>
 
 </details>
 
