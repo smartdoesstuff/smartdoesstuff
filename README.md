@@ -1,4 +1,4 @@
-<img src="assets/banner.jpg" width="100%" alt="Natnawat Panisarasirikul walking along a stone wall at night">
+<img src="assets/banner.svg" width="100%" alt="Natnawat Panisarasirikul walking along a stone wall at night">
 
 <div align="center">
 
@@ -84,12 +84,26 @@ Currently rebuilding it from zero with a cleaner and more maintainable architect
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/smartdoesstuff/smartdoesstuff/agent-badges/agent-badges-shelf-light.png">
-    <img src="https://raw.githubusercontent.com/smartdoesstuff/smartdoesstuff/agent-badges/agent-badges-shelf.png" width="720" alt="Agent Badges earned with Claude Code and Codex">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/smartdoesstuff/smartdoesstuff/agent-badges/agent-badges-overview-light.png">
+    <img src="https://raw.githubusercontent.com/smartdoesstuff/smartdoesstuff/agent-badges/agent-badges-overview.png" width="720" alt="Claude Code and Codex usage in 2026">
   </picture>
-  <br>
-  <sub>Made with <a href="https://github.com/Aryous/agent-badges">agent-badges</a></sub>
 </div>
+
+<details>
+  <summary><strong>Claude Code &amp; Codex badges</strong></summary>
+
+  <br>
+
+  <div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/smartdoesstuff/smartdoesstuff/agent-badges/agent-badges-list-light.png">
+    <img src="https://raw.githubusercontent.com/smartdoesstuff/smartdoesstuff/agent-badges/agent-badges-list.png" width="720" alt="Badges earned with Claude Code and Codex">
+  </picture>
+    <br>
+    <sub>Made with <a href="https://github.com/Aryous/agent-badges">agent-badges</a></sub>
+  </div>
+
+</details>
 
 ---
 
