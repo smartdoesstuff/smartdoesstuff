@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="1600" height="598" alt="" title="Natnawat Panisarasirikul walking along a stone wall at night">
+<a href="https://www.smartdoesstuff.com/" title="View portfolio ↗"><img src="assets/banner.svg" width="1600" height="598" alt="" title="View portfolio ↗"></a>
 
 <div align="center">
 
