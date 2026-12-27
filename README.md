@@ -113,8 +113,8 @@ Currently rebuilding it from zero with a cleaner and more maintainable architect
   <br>
 
   <div align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=smartdoesstuff&amp;theme=github_dark&amp;hide_border=true&amp;show_icons=true&amp;disable_animations=true" height="170" alt="GitHub stats">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=smartdoesstuff&amp;theme=github-dark-blue&amp;hide_border=true" height="170" alt="GitHub streak">
+    <img src="assets/stats.svg" height="170" alt="GitHub stats">
+    <img src="assets/streak.svg" height="170" alt="GitHub streak">
   </div>
 
 </details>

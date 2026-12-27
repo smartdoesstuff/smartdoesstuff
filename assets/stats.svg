@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="195" viewBox="0 0 450 195">
+  <title>GitHub stats temporarily unavailable</title>
+  <rect width="450" height="195" rx="5" fill="#0d1117"/>
+  <g fill="#21262d">
+    <rect x="24" y="22" width="190" height="18" rx="6"/>
+    <rect x="24" y="62" width="155" height="12" rx="6"/>
+    <rect x="24" y="86" width="123" height="12" rx="6"/>
+    <rect x="24" y="110" width="165" height="12" rx="6"/>
+    <rect x="24" y="134" width="138" height="12" rx="6"/>
+    <rect x="24" y="158" width="146" height="12" rx="6"/>
+    <path d="M222 62h40v12h-40z M222 86h40v12h-40z M222 110h40v12h-40z M222 134h40v12h-40z M222 158h40v12h-40z"/>
+    <circle cx="363" cy="110" r="48" fill="none" stroke="#21262d" stroke-width="10"/>
+  </g>
+</svg>
