@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" height="320" alt="" title="Natnawat Panisarasirikul walking along a stone wall at night">
+<img src="assets/banner.svg" width="1600" height="598" alt="" title="Natnawat Panisarasirikul walking along a stone wall at night">
 
 <div align="center">
 
